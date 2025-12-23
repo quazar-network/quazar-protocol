@@ -1,0 +1,12 @@
+[package]
+name = "storage"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+common = { workspace = true }
+tracing = { workspace = true }
+anyhow = { workspace = true }
+libmdbx = "0.6"
+revm = { version = "19.0.0", features = ["std", "secp256k1", "optional_balance_check"] }
+revm-primitives = { version = "15.0.0", features = ["std"] }

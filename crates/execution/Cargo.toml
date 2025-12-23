@@ -1,0 +1,14 @@
+[package]
+name = "execution"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+common = { workspace = true }
+core = { workspace = true }
+storage = { workspace = true }
+anyhow = { workspace = true }
+tracing = { workspace = true }
+revm = { version = "19.0.0", features = ["std", "secp256k1", "optional_balance_check"] }
+bytes = "1.5"
+hex = "0.4"

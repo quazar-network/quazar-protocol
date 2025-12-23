@@ -1,0 +1,14 @@
+[package]
+name = "consensus"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+common = { workspace = true }
+core = { workspace = true }
+storage = { workspace = true }
+network = { workspace = true }
+execution = { workspace = true }
+tokio = { workspace = true }
+tracing = { workspace = true }
+anyhow = { workspace = true }
